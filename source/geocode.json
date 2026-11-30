@@ -1591,6 +1591,13 @@
   "matched": true,
   "state_fips": "36"
  },
+ "the-law-offices-of-nicholas-sheedy": {
+  "county": "Sacramento County",
+  "county_fips": "067",
+  "geoid": "06067",
+  "matched": true,
+  "state_fips": "06"
+ },
  "the-pritchard-firm": {
   "county": "Buncombe County",
   "county_fips": "021",

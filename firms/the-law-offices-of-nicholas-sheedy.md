@@ -12,6 +12,7 @@ The Law Offices of Nicholas Sheedy is a Sacramento, California law firm represen
 ## Contact
 
 - Address: 1820 Avondale Ave, Suite 4, Sacramento, CA 95825
+- County: Sacramento County
 - Phone: 916-646-4600
 - Website: [www.nicholassheedylaw.com](https://www.nicholassheedylaw.com/)
 
@@ -28,6 +29,10 @@ Sacramento, Gold Country foothills, Northern California
 
 - [Avvo](https://www.avvo.com/attorneys/95825-ca-nicholas-sheedy-311012.html)
 - [Justia](https://lawyers.justia.com/lawyer/nicholas-joseph-sheedy-112202)
+
+## Local data
+
+- [Fatal crashes in Sacramento County, California](../reports/fatal-crashes/ca/sacramento-county.md)
 
 ---
 

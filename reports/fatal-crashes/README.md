@@ -1,9 +1,10 @@
 # Fatal Crash Reports by County
 
-County reports built from NHTSA's Fatality Analysis Reporting System. 57 counties are covered. Each report shows fatal crashes and deaths by year, the cities and roads where they happened, and local injury law firms.
+County reports built from NHTSA's Fatality Analysis Reporting System. 58 counties are covered. Each report shows fatal crashes and deaths by year, the cities and roads where they happened, and local injury law firms.
 
 ## California
 
+- [Sacramento County](ca/sacramento-county.md): 154 fatal crashes and 156 deaths in 2024
 - [San Diego County](ca/san-diego-county.md): 282 fatal crashes and 303 deaths in 2024
 - [Stanislaus County](ca/stanislaus-county.md): 76 fatal crashes and 88 deaths in 2024
 - [Ventura County](ca/ventura-county.md): 55 fatal crashes and 58 deaths in 2024
