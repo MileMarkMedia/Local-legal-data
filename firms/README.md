@@ -1,6 +1,6 @@
 # Law Firm Directory
 
-259 law firms in 35 states and provinces. Each page lists the firm's practice areas, offices, attorneys and public profiles.
+260 law firms in 35 states and provinces. Each page lists the firm's practice areas, offices, attorneys and public profiles.
 
 ## Alabama
 
@@ -19,6 +19,7 @@
 - [The Probate Guy](the-probate-guy.md), Buena Park: Probate, Estate Planning
 - [Wadhwani & Shanfeld](wadhwani-shanfeld.md), Sherman Oaks: Bankruptcy
 - [Zavala Law](zavala-law.md), Ventura: Car Accidents, Personal Injury
+- [The Law Offices of Nicholas Sheedy](the-law-offices-of-nicholas-sheedy.md), Sacramento: Workers' Compensation, Social Security Disability, Personal Injury
 
 ## Colorado
 

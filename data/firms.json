@@ -1,5 +1,5 @@
 {
- "count": 259,
+ "count": 260,
  "firms": [
   {
    "areas_served": [
@@ -17059,6 +17059,58 @@
    "state": "GA",
    "street": "11175 Cicero Dr., Building 200, Suite 100",
    "website": "https://www.cassuttlaw.com/",
+   "year_established": null
+  },
+  {
+   "areas_served": [
+    "Sacramento, Gold Country foothills, Northern California"
+   ],
+   "attorneys": [
+    {
+     "name": "Nicholas Sheedy",
+     "role": "Attorney"
+    },
+    {
+     "name": "Connor Sheedy",
+     "role": "Attorney"
+    }
+   ],
+   "city": "Sacramento",
+   "country": "US",
+   "county": null,
+   "county_fips": null,
+   "description": "The Law Offices of Nicholas Sheedy is a Sacramento, California law firm representing injured workers, injury victims and union members in workers' compensation, Social Security Disability, personal injury and labor law matters. Founding attorney Nicholas Sheedy brings more than 35 years of legal experience, has been licensed in California since 1995, and is a graduate of the University of California, Davis and Lincoln Law School of Sacramento. He is joined by attorney Connor Sheedy, a Sacramento native with jury trial and complex litigation experience. The firm handles workers' compensation claims for temporary and permanent disability, cumulative trauma, appeals, Labor Code 132a discrimination and serious and willful misconduct, coordinates EDD, Subsequent Injuries Benefits Trust Fund and SSDI benefits, and represents Teamsters, CWA, CSEA, ILWU and IUOE members along with UPS, delivery, construction, warehouse, healthcare and government workers. Its personal injury practice covers motor vehicle accidents, slip and falls, dog attacks, premises liability, product liability and wrongful death, and its labor law practice covers wrongful termination, discrimination, retaliation and wage and hour claims. The firm serves Sacramento, the Gold Country foothills and Northern California from Fresno to Redding, works on a contingency basis with no upfront costs and offers a free consultation. The Law Offices of Nicholas Sheedy is located at 1820 Avondale Ave, Suite 4, Sacramento, CA 95825 and can be reached by phone at 916-646-4600.",
+   "id": "the-law-offices-of-nicholas-sheedy",
+   "name": "The Law Offices of Nicholas Sheedy",
+   "offices": [
+    {
+     "address": "1820 Avondale Ave, Suite 4, Sacramento, CA 95825",
+     "label": "Sacramento",
+     "phone": "(916) 646-4600"
+    }
+   ],
+   "phone": "916-646-4600",
+   "postal_code": "95825",
+   "practice_areas": [
+    "Workers' Compensation",
+    "Social Security Disability",
+    "Personal Injury",
+    "Employment Law"
+   ],
+   "profiles": [
+    {
+     "label": "Avvo",
+     "url": "https://www.avvo.com/attorneys/95825-ca-nicholas-sheedy-311012.html"
+    },
+    {
+     "label": "Justia",
+     "url": "https://lawyers.justia.com/lawyer/nicholas-joseph-sheedy-112202"
+    }
+   ],
+   "recognition": [],
+   "state": "CA",
+   "street": "1820 Avondale Ave, Suite 4",
+   "website": "https://www.nicholassheedylaw.com/",
    "year_established": null
   }
  ],
