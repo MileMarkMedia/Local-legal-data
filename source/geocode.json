@@ -222,13 +222,6 @@
   "matched": true,
   "state_fips": "34"
  },
- "cohan-law-firm": {
-  "county": "New York County",
-  "county_fips": "061",
-  "geoid": "36061",
-  "matched": true,
-  "state_fips": "36"
- },
  "colvin-saenz-rodriguez-kennamer-llp": {
   "county": "Cameron County",
   "county_fips": "061",
@@ -1002,13 +995,6 @@
   "matched": true,
   "state_fips": "12"
  },
- "lunsford-baskin-priebe-pllc": {
-  "county": "Orleans Parish",
-  "county_fips": "071",
-  "geoid": "22071",
-  "matched": true,
-  "state_fips": "22"
- },
  "madonna-law-group": {
   "county": "Pasco County",
   "county_fips": "101",
@@ -1276,13 +1262,6 @@
   "geoid": "09120",
   "matched": true,
   "state_fips": "09"
- },
- "rinaldo-law-group": {
-  "county": "Hillsborough County",
-  "county_fips": "057",
-  "geoid": "12057",
-  "matched": true,
-  "state_fips": "12"
  },
  "robert-e-craven-associates": {
   "county": "Washington County",

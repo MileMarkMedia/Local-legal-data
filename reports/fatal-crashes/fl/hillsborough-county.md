@@ -59,7 +59,6 @@ Source: [NHTSA FARS national data files](https://www.nhtsa.gov/research-data/fat
 - [Franco Law Firm](../../../firms/franco-law-firm.md), Tampa: Workers' Compensation, Personal Injury
 - [Kobal Law](../../../firms/kobal-law.md), Tampa: Workers' Compensation, Personal Injury
 - [Moore Law](../../../firms/moore-law.md), Tampa: Personal Injury
-- [Rinaldo Law Group](../../../firms/rinaldo-law-group.md), Tampa: Personal Injury, Car Accidents
 - [The Law Office of Laura A. Olson, P.A.](../../../firms/the-law-office-of-laura-a-olson-p-a.md), Tampa: Personal Injury
 
 ---

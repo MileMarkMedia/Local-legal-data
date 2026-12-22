@@ -4,7 +4,7 @@ Open data about U.S. law firms and local legal topics, published as plain files 
 
 ## What is here
 
-- [Law firm directory](firms/README.md): 261 firms with practice areas, offices, attorneys and public profiles
+- [Law firm directory](firms/README.md): 258 firms with practice areas, offices, attorneys and public profiles
 - [firms.csv](data/firms.csv) and [firms.json](data/firms.json): the same directory as a dataset
 - [Fatal crash reports by county](reports/fatal-crashes/README.md): 59 county reports from federal crash data
 - [fatal-crashes-by-county.csv](data/fatal-crashes-by-county.csv): yearly county totals
@@ -13,14 +13,14 @@ Open data about U.S. law firms and local legal topics, published as plain files 
 
 | Practice area | Firms |
 | --- | --- |
-| Personal Injury | 93 |
+| Personal Injury | 91 |
 | Family Law | 65 |
 | Divorce | 55 |
 | Criminal Defense | 48 |
-| Car Accidents | 32 |
+| Car Accidents | 30 |
 | Estate Planning | 28 |
-| Workers' Compensation | 19 |
 | Real Estate Law | 18 |
+| Workers' Compensation | 18 |
 | Probate | 18 |
 | Bankruptcy | 15 |
 | Business Litigation | 15 |

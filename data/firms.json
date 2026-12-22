@@ -1,5 +1,5 @@
 {
- "count": 261,
+ "count": 258,
  "firms": [
   {
    "areas_served": [
@@ -2255,49 +2255,6 @@
    "street": "1 Edgeview Dr, Suite C",
    "website": "https://www.citizensoldierlaw.com/",
    "year_established": 2013
-  },
-  {
-   "areas_served": [
-    "Bronx & Brooklyn",
-    "NYC"
-   ],
-   "attorneys": [
-    {
-     "name": "Michael Cohan",
-     "role": "Managing Partner"
-    }
-   ],
-   "city": "New York",
-   "country": "US",
-   "county": "New York County",
-   "county_fips": "36061",
-   "description": "Cohan Law Firm is a New York City personal injury law firm serving clients throughout the Bronx and Brooklyn, as well as Manhattan, Queens, Staten Island, Long Island, and Westchester County. Founded in 2016 by managing partner Michael Cohan, who has been licensed in New York since 2012, the firm handles motor vehicle, rideshare, and pedestrian accidents, premises liability, construction accidents, medical malpractice, product liability, catastrophic injury, nursing home neglect, and wrongful death cases. Michael Cohan earned his law degree from St. John's University School of Law, clerked for a federal judge, and worked at the U.S. Department of Labor, and he has been recognized by Super Lawyers, the Million Dollar and Multi-Million Dollar Advocates Forums, and The National Trial Lawyers Top 40 Under 40. The firm has recovered more than $100 million for clients, including a $4,000,000 global settlement with a multinational company and a $2,500,000 recovery for a client struck by a car dealer delivery vehicle. The firm represents injured individuals and their families on a contingency fee basis and serves clients in English and Spanish. Cohan Law Firm is located at 401 Park Ave S, 10th Floor, New York, NY 10016 and can be reached by phone at 212-601-2693.",
-   "id": "cohan-law-firm",
-   "name": "Cohan Law Firm",
-   "offices": [
-    {
-     "address": "401 Park Ave S, 10th Floor, New York, NY 10016",
-     "label": "New York",
-     "phone": "(212) 601-2693"
-    }
-   ],
-   "phone": "212-601-2693",
-   "postal_code": "10016",
-   "practice_areas": [
-    "Personal Injury",
-    "Car Accidents"
-   ],
-   "profiles": [],
-   "recognition": [
-    "Super Lawyers Rising Stars",
-    "Million Dollar Advocates Forum",
-    "Multi-Million Dollar Advocates Forum",
-    "National Trial Lawyers - Top 40 Under 40"
-   ],
-   "state": "NY",
-   "street": "401 Park Ave S, 10th Floor",
-   "website": "https://www.cohanlegal.com/",
-   "year_established": 2016
   },
   {
    "areas_served": [
@@ -9407,93 +9364,6 @@
   },
   {
    "areas_served": [
-    "Jackson, MS & New Orleans, LA"
-   ],
-   "attorneys": [
-    {
-     "name": "Rob Lunsford",
-     "role": "Founding Partner"
-    },
-    {
-     "name": "Brad Baskin",
-     "role": "Partner"
-    },
-    {
-     "name": "Jennifer Priebe",
-     "role": "Partner"
-    },
-    {
-     "name": "Andrew Rueff",
-     "role": "Attorney"
-    },
-    {
-     "name": "Keaton Belk",
-     "role": "Attorney"
-    },
-    {
-     "name": "Erin Heimlicher",
-     "role": "Attorney"
-    },
-    {
-     "name": "Jared Martin",
-     "role": "Attorney"
-    }
-   ],
-   "city": "New Orleans",
-   "country": "US",
-   "county": "Orleans Parish",
-   "county_fips": "22071",
-   "description": "Lunsford, Baskin & Priebe PLLC is a workers' compensation law firm founded in 2013 that represents injured workers throughout Mississippi and Louisiana. Most lawyers who take comp cases are personal injury attorneys handling them on the side. This firm is different because workers' compensation is the center of its practice. Its attorneys bring over 75 years of combined experience and have recovered more than $100 million in settlements for their clients. Founding partner Rob Lunsford has represented injured workers for his entire career. Partners Brad Baskin and Jennifer Priebe have been recognized by Best Lawyers, Super Lawyers, and The National Trial Lawyers. The firm takes on denied and terminated claims involving back and spine injuries, fractures, shoulder and knee injuries, and the occupational conditions firefighters and first responders face. Consultations are free, the firm advances case costs, and it is paid only if it recovers benefits. Spanish is spoken. Lunsford, Baskin & Priebe is located at 317 E Capitol St, Suite 600, Jackson, MS 39201 and 5333 Magazine St, New Orleans, LA 70115, and can be reached by phone at 601-488-3975 or 504-788-2994.",
-   "id": "lunsford-baskin-priebe-pllc",
-   "name": "Lunsford, Baskin & Priebe PLLC",
-   "offices": [
-    {
-     "address": "5333 Magazine Street, New Orleans, LA 70115",
-     "label": "New Orleans",
-     "phone": "(504) 788-2994"
-    },
-    {
-     "address": "317 E. Capitol Street, Ste. 600, Jackson, MS 39201",
-     "label": "Jackson",
-     "phone": "(601) 488-3975"
-    }
-   ],
-   "phone": "504-788-2994",
-   "postal_code": "70115",
-   "practice_areas": [
-    "Workers' Compensation"
-   ],
-   "profiles": [
-    {
-     "label": "Facebook",
-     "url": "https://www.facebook.com/LunsfordBaskin"
-    },
-    {
-     "label": "Instagram",
-     "url": "https://www.instagram.com/lbpattorneys"
-    },
-    {
-     "label": "LinkedIn",
-     "url": "https://www.linkedin.com/company/pollan-dobbs-pllc"
-    },
-    {
-     "label": "Google Business",
-     "url": "https://maps.app.goo.gl/mSsWdtmzvo5fTbwG6"
-    }
-   ],
-   "recognition": [
-    "Best Lawyers",
-    "Super Lawyers",
-    "The National Trial Lawyers Top 100",
-    "The National Trial Lawyers Top 40 Under 40"
-   ],
-   "state": "LA",
-   "street": "5333 Magazine Street",
-   "website": "https://www.lunsfordbaskin.com/",
-   "year_established": 2013
-  },
-  {
-   "areas_served": [
     "Dade City and Zephyrhills"
    ],
    "attorneys": [
@@ -12008,82 +11878,6 @@
    "street": "1087 Broad St",
    "website": "https://www.rileyup.com/",
    "year_established": 2014
-  },
-  {
-   "areas_served": [
-    "Tampa"
-   ],
-   "attorneys": [
-    {
-     "name": "Catherine M. Rinaldo",
-     "role": "Founding Partner"
-    }
-   ],
-   "city": "Tampa",
-   "country": "US",
-   "county": "Hillsborough County",
-   "county_fips": "12057",
-   "description": "Rinaldo Law Group is a Tampa personal injury firm founded by Catherine M. Rinaldo, a member of The Florida Bar since 1985, serving clients throughout Tampa and Hillsborough County. The firm handles car, truck, motorcycle, bicycle, and pedestrian accidents, wrongful death, medical malpractice, premises liability, and uninsured motorist claims. Built on the principles of dignity and trust, the firm brings more than 30 years of experience representing injured clients against negligent parties and their insurance companies. Results include an $8.25 million wrongful death recovery, a $4 million truck accident recovery, and a $1.65 million recovery for rehab facility neglect. Catherine Rinaldo holds an AV Preeminent rating from Martindale-Hubbell and an Excellent rating from Avvo, is a member of the Multi-Million Dollar Advocates Forum and Million Dollar Advocates Forum, and is a graduate and faculty member of the Keenan Ball Trial College. She has been featured on ABC Action News and Tampa Bay's Morning Blend. The firm offers free consultations, works on a contingency basis, makes home and hospital visits, and serves Spanish speaking clients. Rinaldo Law Group is located at 3800 Bay to Bay Blvd, Tampa, FL 33629 and can be reached by phone at 813-831-9999.",
-   "id": "rinaldo-law-group",
-   "name": "Rinaldo Law Group",
-   "offices": [
-    {
-     "address": "3800 W Bay to Bay Blvd., Suite 11, Tampa, FL 33629",
-     "label": "Tampa",
-     "phone": "(813) 831-9999"
-    },
-    {
-     "address": "3905 Crescent Park Dr., STE 141, Riverview, FL 33578",
-     "label": "Riverview (by appointment)",
-     "phone": "(813) 831-9999"
-    }
-   ],
-   "phone": "813-831-9999",
-   "postal_code": "33629",
-   "practice_areas": [
-    "Personal Injury",
-    "Car Accidents"
-   ],
-   "profiles": [
-    {
-     "label": "Facebook",
-     "url": "https://www.facebook.com/rinaldolawgrouptampabay"
-    },
-    {
-     "label": "Avvo",
-     "url": "https://www.avvo.com/attorneys/33629-fl-catherine-rinaldo-1265154.html"
-    },
-    {
-     "label": "Lawyers.com",
-     "url": "https://www.lawyers.com/tampa/florida/rinaldo-law-group-2103318-f"
-    },
-    {
-     "label": "Yelp",
-     "url": "https://www.yelp.com/biz/rinaldo-law-group-tampa-2"
-    },
-    {
-     "label": "LinkedIn",
-     "url": "https://www.linkedin.com/in/catherine-rinaldo-a5398148"
-    },
-    {
-     "label": "YouTube",
-     "url": "https://www.youtube.com/channel/UCCeP0P03Y7bBdpgAxv1eQew"
-    },
-    {
-     "label": "Google Business",
-     "url": "https://g.page/TampaPersonalInjuryLaw?share"
-    }
-   ],
-   "recognition": [
-    "AV Preeminent rating from Martindale-Hubbell",
-    "Avvo Excellent rating",
-    "Million Dollar Advocates Forum",
-    "Multi-Million Dollar Advocates Forum"
-   ],
-   "state": "FL",
-   "street": "3800 Bay to Bay Blvd",
-   "website": "https://www.tampainjuryaccidentlaw.com/",
-   "year_established": null
   },
   {
    "areas_served": [

@@ -1,6 +1,6 @@
 # Law Firm Directory
 
-261 law firms in 35 states and provinces. Each page lists the firm's practice areas, offices, attorneys and public profiles.
+258 law firms in 34 states and provinces. Each page lists the firm's practice areas, offices, attorneys and public profiles.
 
 ## Alabama
 
@@ -135,7 +135,6 @@
 - [Pita Weber Del Prado](pita-weber-del-prado.md), Miami: Personal Injury
 - [Rabin Kammerer Johnson](rabin-kammerer-johnson.md), West Palm Beach: Business Litigation, Securities Law
 - [Ratzan & Faccidomo LLC](ratzan-faccidomo-llc.md), Miami: Criminal Defense
-- [Rinaldo Law Group](rinaldo-law-group.md), Tampa: Personal Injury, Car Accidents
 - [Robert S. Norell, P.A.](robert-s-norell-p-a.md), Plantation: Employment Law
 - [Ronald Cutler, P.A.](ronald-cutler-p-a.md), Daytona Beach: Tax Law
 - [Salazar & Kelly Law Group, P.A.](salazar-kelly-law-group-p-a.md), Kissimmee: Criminal Defense, Personal Injury
@@ -205,10 +204,6 @@
 - [Cessna & George Law Firm](cessna-george-law-firm.md), London: Personal Injury, Criminal Defense, Family Law
 - [Whitfield Crosby & Flynn](whitfield-crosby-flynn.md), Madisonville: Personal Injury, Car Accidents
 
-## Louisiana
-
-- [Lunsford, Baskin & Priebe PLLC](lunsford-baskin-priebe-pllc.md), New Orleans: Workers' Compensation
-
 ## Maine
 
 - [Bigos Law](bigos-law.md), Auburn: Personal Injury
@@ -263,7 +258,6 @@
 ## New York
 
 - [Cavallo & Cavallo](cavallo-cavallo.md), Bronx: Estate Planning
-- [Cohan Law Firm](cohan-law-firm.md), New York: Personal Injury, Car Accidents
 - [Hillen Druek, PLLC](hillen-druek-pllc.md), Islandia: Divorce
 - [Law Office of Linda Kenney Baden](law-office-of-linda-kenney-baden.md), New York: Criminal Defense, Employment Law
 - [Law Office of Michael Lawrence Varon, PLLC](law-office-of-michael-lawrence-varon-pllc.md), White Plains: Workers' Compensation, Social Security Disability, Veterans Benefits
