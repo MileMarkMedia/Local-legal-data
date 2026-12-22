@@ -1,5 +1,5 @@
 {
- "count": 260,
+ "count": 261,
  "firms": [
   {
    "areas_served": [
@@ -17112,6 +17112,77 @@
    "street": "1820 Avondale Ave, Suite 4",
    "website": "https://www.nicholassheedylaw.com/",
    "year_established": null
+  },
+  {
+   "areas_served": [
+    "Atlanta and metro Atlanta"
+   ],
+   "attorneys": [
+    {
+     "name": "Steven N. Jones",
+     "role": "Founding Attorney"
+    }
+   ],
+   "city": "Atlanta",
+   "country": "US",
+   "county": null,
+   "county_fips": null,
+   "description": "Steven Jones Injury Law is an Atlanta personal injury law firm led by attorney Steven N. Jones, a former Fulton County prosecutor with 18 years of legal experience. Steven was seriously hurt in his own car accident, handled the claim himself and used the recovery to start his practice. Founded in 2017, the firm represents people injured in car, truck, motorcycle, pedestrian and rideshare accidents, slip and falls, dog bites, nursing home abuse and wrongful death cases, and has secured over $5 million in settlements. Before private practice, Steven served in the Fulton County District Attorney's Office, where he was recognized as Non-Complex Trial Attorney of the Year and later directed the Community Prosecution Unit. He earned his law degree from Cornell Law School, and the firm is recognized by The National Trial Lawyers. Clients throughout Atlanta, Sandy Springs, Marietta, Smyrna, Decatur and the surrounding metro counties can reach the firm 24/7, consultations are free, and there is no attorney fee unless compensation is recovered. Steven Jones Injury Law is located at 1899 Powers Ferry Rd, Suite 240, Atlanta, GA 30339 and can be reached by phone at 404-731-0000.",
+   "id": "steven-jones-injury-law",
+   "name": "Steven Jones Injury Law",
+   "offices": [
+    {
+     "address": "1899 Powers Ferry Rd, Suite 240, Atlanta, GA 30339",
+     "label": "Atlanta",
+     "phone": "(404) 731-0000"
+    }
+   ],
+   "phone": "404-731-0000",
+   "postal_code": "30339",
+   "practice_areas": [
+    "Personal Injury",
+    "Car Accidents",
+    "Slip and Fall",
+    "Dog Bites",
+    "Nursing Home Abuse"
+   ],
+   "profiles": [
+    {
+     "label": "Facebook",
+     "url": "https://www.facebook.com/injuredbelieveinsteven"
+    },
+    {
+     "label": "Instagram",
+     "url": "https://www.instagram.com/injuredbelieveinsteven"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/@injuredbelieveinsteven"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/@injuredbelieveinsteven"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/injuredbelieveinsteven"
+    },
+    {
+     "label": "Yelp",
+     "url": "https://www.yelp.com/biz/steven-jones-injury-law-atlanta"
+    },
+    {
+     "label": "Avvo",
+     "url": "https://www.avvo.com/attorneys/30030-ga-steven-jones-1915156.html"
+    }
+   ],
+   "recognition": [
+    "The National Trial Lawyers"
+   ],
+   "state": "GA",
+   "street": "1899 Powers Ferry Rd, Suite 240",
+   "website": "https://believeinsteven.com/",
+   "year_established": 2017
   }
  ],
  "updated": "2026-11-11"

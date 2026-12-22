@@ -1,6 +1,6 @@
 # Law Firm Directory
 
-260 law firms in 35 states and provinces. Each page lists the firm's practice areas, offices, attorneys and public profiles.
+261 law firms in 35 states and provinces. Each page lists the firm's practice areas, offices, attorneys and public profiles.
 
 ## Alabama
 
@@ -187,6 +187,7 @@
 - [The Solomon Firm LLC](the-solomon-firm-llc.md), Atlanta: Family Law, Divorce, Criminal Defense
 - [The Spizman Firm](the-spizman-firm.md), Atlanta: DUI Defense, Drug Crime Defense, Family Law
 - [Cassutt Law Firm](cassutt-law-firm.md), Alpharetta: Business Law, Real Estate Law
+- [Steven Jones Injury Law](steven-jones-injury-law.md), Atlanta: Personal Injury, Car Accidents, Slip and Fall
 
 ## Illinois
 
