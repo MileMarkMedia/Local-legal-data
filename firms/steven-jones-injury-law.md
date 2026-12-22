@@ -13,6 +13,7 @@ Steven Jones Injury Law is an Atlanta personal injury law firm led by attorney S
 ## Contact
 
 - Address: 1899 Powers Ferry Rd, Suite 240, Atlanta, GA 30339
+- County: Cobb County
 - Phone: 404-731-0000
 - Website: [believeinsteven.com](https://believeinsteven.com/)
 
@@ -39,6 +40,10 @@ Established in 2017.
 - [LinkedIn](https://www.linkedin.com/in/injuredbelieveinsteven)
 - [Yelp](https://www.yelp.com/biz/steven-jones-injury-law-atlanta)
 - [Avvo](https://www.avvo.com/attorneys/30030-ga-steven-jones-1915156.html)
+
+## Local data
+
+- [Fatal crashes in Cobb County, Georgia](../reports/fatal-crashes/ga/cobb-county.md)
 
 ---
 

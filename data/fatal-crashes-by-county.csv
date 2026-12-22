@@ -84,6 +84,11 @@ county_fips,county,state,year,fatal_crashes,deaths,multi_vehicle_fatal_crashes
 12127,Volusia County,FL,2022,124,131,64
 12127,Volusia County,FL,2023,104,110,49
 12127,Volusia County,FL,2024,101,108,43
+13067,Cobb County,GA,2020,78,84,46
+13067,Cobb County,GA,2021,64,65,34
+13067,Cobb County,GA,2022,67,69,28
+13067,Cobb County,GA,2023,50,54,20
+13067,Cobb County,GA,2024,53,56,21
 13089,DeKalb County,GA,2020,91,91,48
 13089,DeKalb County,GA,2021,138,145,66
 13089,DeKalb County,GA,2022,119,126,54

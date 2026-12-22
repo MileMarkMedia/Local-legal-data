@@ -1,6 +1,6 @@
 # Fatal Crash Reports by County
 
-County reports built from NHTSA's Fatality Analysis Reporting System. 58 counties are covered. Each report shows fatal crashes and deaths by year, the cities and roads where they happened, and local injury law firms.
+County reports built from NHTSA's Fatality Analysis Reporting System. 59 counties are covered. Each report shows fatal crashes and deaths by year, the cities and roads where they happened, and local injury law firms.
 
 ## California
 
@@ -30,6 +30,7 @@ County reports built from NHTSA's Fatality Analysis Reporting System. 58 countie
 
 ## Georgia
 
+- [Cobb County](ga/cobb-county.md): 53 fatal crashes and 56 deaths in 2024
 - [DeKalb County](ga/dekalb-county.md): 98 fatal crashes and 106 deaths in 2024
 - [Fulton County](ga/fulton-county.md): 91 fatal crashes and 95 deaths in 2024
 - [Gwinnett County](ga/gwinnett-county.md): 61 fatal crashes and 65 deaths in 2024
